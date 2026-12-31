@@ -14,12 +14,49 @@
             margin: 0;
             padding: 0;
         }
+
         .box{
-            height: 133px;
+            height: 433px;
             width: 80vw;
             padding: 3px;
             margin: 3px;
             border: 2px solid black;
+        }
+
+        .box1{
+          background-color: aqua;
+          position: sticky;
+          top: 0px;
+          height: 111px;
+          width: 100%;
+          margin: 0;
+          padding: 0;
+          /* top: 10px;
+          left: 40px; */
+          /* z-index: 1; */
+        }
+        .box2{
+          background-color: #fff;
+          /* position: relative; */
+          /* top: 34px;
+          left: 53px; */
+        }
+        .box3{
+          background-color: antiquewhite;
+          /* position: fixed;
+          bottom: 0px;
+          left: 8vw;
+          height: 111px; */
+        }
+        .box4{
+          background-color: purple;
+        }
+        
+        .parent{
+          padding: 43px;
+          margin: 34px;
+          border: 3px solid purple;
+          position: absolute;
         }
 
     </style>
@@ -27,9 +64,11 @@
   </head>
   <body>
     <h1>Position property css</h1>
-    <div class="box box1"></div>
-    <div class="box box2"></div>
-    <div class="box box3"></div>
-    <div class="box box4"></div>
+    <div class="parent">
+      <div class="box box1"></div> 
+      <div class="box box2"></div>
+      <div class="box box3"></div>
+      <div class="box box4"></div>
+    </div>
   </body>
 </html>
